@@ -140,7 +140,7 @@ else
     --zip-file "fileb://$TMPDIR/lambda.zip" \
     --timeout 30 \
     --memory-size 128 \
-    --environment "Variables={CODEBUILD_PROJECT=${PROJECT_NAME},DEBOUNCE_SECONDS=300}" \
+    --environment "Variables={OPENSSL_CONF=/dev/null,CODEBUILD_PROJECT=${PROJECT_NAME},DEBOUNCE_SECONDS=300}" \
     --tags "Project-Code=labs-dash" "Owner=aip-labs" "Environment=prd" \
     > /dev/null
   echo "created"
